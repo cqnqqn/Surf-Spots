@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoCal Surf Forecast & Board Picker</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>SoCal Surf Forecast</h1>
+    <p class="subtitle">South OC & North County SD &mdash; 7-Day Board Picker</p>
+    <div class="board-legend">
+      <div class="legend-item longboard"><span class="board-dot"></span>Almond Logistic 9&rsquo;6&rdquo;</div>
+      <div class="legend-item midlength"><span class="board-dot"></span>Pleasant Pheasant 6&rsquo;10&rdquo;</div>
+      <div class="legend-item fish"><span class="board-dot"></span>Special Recipe Fish 5&rsquo;6&rdquo;</div>
+    </div>
+  </header>
+
+  <main id="app">
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>Fetching forecasts&hellip;</p>
+    </div>
+
+    <div id="regions"></div>
+  </main>
+
+  <footer>
+    <p>Wave data from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo Marine API</a>. Board recommendations are approximate &mdash; always use your judgment.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
